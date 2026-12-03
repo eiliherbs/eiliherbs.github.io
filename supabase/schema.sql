@@ -112,9 +112,9 @@ create policy inquiries_insert on public.inquiries
   for insert to anon, authenticated
   with check (
     char_length(company_name) between 2 and 200
-    and char_length(country) between 2 and 80
+    and char_length(country) <= 80
     and char_length(email) between 6 and 200
-    and cardinality(herbs) between 1 and 8
+    and cardinality(herbs) <= 8
   );
 
 drop policy if exists account_requests_insert on public.account_requests;

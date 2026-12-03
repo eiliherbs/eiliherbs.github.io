@@ -9,7 +9,6 @@ import { herbs, type HerbId, type HerbRecord } from '@/data/catalog'
 import { mapUrl, site, toEmbedUrl } from '@/data/site'
 import { useAuth } from '@/lib/useAuth'
 import { saveInquiry } from '@/lib/inquiries'
-import { isEmail } from '@/lib/validate'
 
 export function LandingPage() {
   return (
@@ -28,7 +27,8 @@ function Hero() {
   const { t } = useTranslation()
   return (
     <section className="relative overflow-hidden bg-olive-deep text-alabaster">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_20%_80%,rgb(212_163_89/0.2),transparent_50%),radial-gradient(ellipse_at_80%_10%,rgb(166_94_62/0.25),transparent_42%)]" />
+      <img src="/images/estate.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <div className="absolute inset-0 bg-olive-deep/70" />
       <div className="relative mx-auto grid min-h-[88vh] max-w-6xl content-end px-5 py-20">
         <p className="rise text-xs font-semibold tracking-[0.22em] text-gold uppercase">{t('hero.eyebrow')}</p>
         <h1 className="rise mt-4 max-w-3xl font-serif text-5xl leading-[1.05] text-alabaster sm:text-6xl">
@@ -123,7 +123,7 @@ function Catalog() {
       <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
         {herbs.map((herb) => (
           <article key={herb.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
-            <HerbArtwork id={herb.id} />
+            <HerbArtwork id={herb.id} alt={t(`catalog.${herb.id}Name`)} />
             <div className="flex flex-1 flex-col p-5">
               <p className="text-xs tracking-[0.14em] text-terracotta uppercase">{herb.greekName}</p>
               <h3 className="mt-2 font-serif text-3xl leading-none text-olive">{t(`catalog.${herb.id}Name`)}</h3>
@@ -242,64 +242,35 @@ function Estates() {
 
 function Contact() {
   const { t } = useTranslation()
-  const [companyName, setCompanyName] = useState('')
-  const [vatId, setVatId] = useState('')
-  const [country, setCountry] = useState('')
-  const [email, setEmail] = useState('')
-  const [selected, setSelected] = useState<HerbId[]>([])
-  const [volume, setVolume] = useState('')
-  const [samples, setSamples] = useState(false)
-  const [notes, setNotes] = useState('')
+  const [name, setName] = useState('')
+  const [contact, setContact] = useState('')
+  const [note, setNote] = useState('')
   const [honeypot, setHoneypot] = useState('')
   const [message, setMessage] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
 
-  function toggleHerb(id: HerbId) {
-    setSelected((current) => (current.includes(id) ? current.filter((item) => item !== id) : [...current, id]))
-  }
-
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!isEmail(email)) {
-      setMessage('contact.invalidEmail')
+    if (name.trim().length < 2) {
+      setMessage('contact.missingName')
       return
     }
-    if (selected.length === 0) {
-      setMessage('contact.missingHerbs')
+    if (contact.trim().length < 6) {
+      setMessage('contact.invalidContact')
       return
     }
-    let volumeKg: number | null = null
-    if (volume.trim() !== '') {
-      const parsed = Number(volume)
-      if (!Number.isFinite(parsed) || parsed < 0) {
-        setMessage('contact.invalidVolume')
-        return
-      }
-      volumeKg = parsed
+    if (note.trim().length < 2) {
+      setMessage('contact.missingMessage')
+      return
     }
     setBusy(true)
     setMessage(null)
     try {
-      const where = await saveInquiry({
-        companyName,
-        vatId,
-        country,
-        email,
-        herbs: selected,
-        volumeKg,
-        requestSamples: samples,
-        notes,
-        honeypot,
-      })
+      const where = await saveInquiry({ name, contact, message: note, honeypot })
       setMessage(where === 'local' ? 'contact.localSuccess' : 'contact.success')
-      setCompanyName('')
-      setVatId('')
-      setCountry('')
-      setEmail('')
-      setSelected([])
-      setVolume('')
-      setSamples(false)
-      setNotes('')
+      setName('')
+      setContact('')
+      setNote('')
     } catch {
       setMessage('contact.error')
     } finally {
@@ -313,6 +284,7 @@ function Contact() {
         <p className="text-xs font-semibold tracking-[0.2em] text-terracotta uppercase">{t('contact.eyebrow')}</p>
         <h2 className="mt-3 font-serif text-4xl text-olive sm:text-5xl">{t('contact.title')}</h2>
         <p className="mt-5 leading-7 text-charcoal/80">{t('contact.body')}</p>
+        <p className="mt-4 leading-7 text-charcoal/80">{t('contact.aside')}</p>
         {site.contactIsPlaceholder ? (
           <p className="mt-4 rounded-md border border-gold/50 bg-gold/10 px-4 py-3 text-sm">{t('contact.placeholder')}</p>
         ) : null}
@@ -336,47 +308,35 @@ function Contact() {
       </div>
       <form className="grid gap-4 rounded-2xl border border-line bg-white p-6" onSubmit={(event) => void onSubmit(event)}>
         <label className="grid gap-1 text-sm font-medium">
-          {t('contact.company')}
-          <input className={fieldClass} required value={companyName} onChange={(event) => setCompanyName(event.target.value)} />
-        </label>
-        <div className="grid gap-4 sm:grid-cols-2">
-          <label className="grid gap-1 text-sm font-medium">
-            {t('contact.vat')}
-            <input className={fieldClass} value={vatId} onChange={(event) => setVatId(event.target.value)} />
-          </label>
-          <label className="grid gap-1 text-sm font-medium">
-            {t('contact.country')}
-            <input className={fieldClass} required value={country} onChange={(event) => setCountry(event.target.value)} />
-          </label>
-        </div>
-        <label className="grid gap-1 text-sm font-medium">
-          {t('contact.workEmail')}
-          <input className={fieldClass} type="email" required value={email} onChange={(event) => setEmail(event.target.value)} />
-        </label>
-        <fieldset className="grid gap-2">
-          <legend className="text-sm font-medium">{t('contact.herbs')}</legend>
-          {herbs.map((herb) => (
-            <label key={herb.id} className="flex items-center gap-2 text-sm">
-              <input
-                type="checkbox"
-                checked={selected.includes(herb.id)}
-                onChange={() => toggleHerb(herb.id)}
-              />
-              {t(`catalog.${herb.id}Name`)}
-            </label>
-          ))}
-        </fieldset>
-        <label className="grid gap-1 text-sm font-medium">
-          {t('contact.volume')}
-          <input className={fieldClass} inputMode="decimal" value={volume} onChange={(event) => setVolume(event.target.value)} />
-        </label>
-        <label className="flex items-center gap-2 text-sm">
-          <input type="checkbox" checked={samples} onChange={(event) => setSamples(event.target.checked)} />
-          {t('contact.samples')}
+          {t('contact.name')}
+          <input
+            className={fieldClass}
+            required
+            placeholder={t('contact.namePlaceholder')}
+            value={name}
+            onChange={(event) => setName(event.target.value)}
+          />
         </label>
         <label className="grid gap-1 text-sm font-medium">
-          {t('contact.note')}
-          <textarea className={fieldClass} rows={3} value={notes} onChange={(event) => setNotes(event.target.value)} />
+          {t('contact.reach')}
+          <input
+            className={fieldClass}
+            required
+            placeholder={t('contact.reachPlaceholder')}
+            value={contact}
+            onChange={(event) => setContact(event.target.value)}
+          />
+        </label>
+        <label className="grid gap-1 text-sm font-medium">
+          {t('contact.message')}
+          <textarea
+            className={fieldClass}
+            rows={4}
+            required
+            placeholder={t('contact.messagePlaceholder')}
+            value={note}
+            onChange={(event) => setNote(event.target.value)}
+          />
         </label>
         <Honeypot value={honeypot} onChange={setHoneypot} />
         {message ? <p className="text-sm leading-6">{t(message)}</p> : null}

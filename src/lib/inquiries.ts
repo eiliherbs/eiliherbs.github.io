@@ -2,14 +2,9 @@ import { isHerbId, type HerbId } from '@/data/catalog'
 import { supabase } from '@/lib/supabase'
 
 export type InquiryInput = {
-  companyName: string
-  vatId: string
-  country: string
-  email: string
-  herbs: HerbId[]
-  volumeKg: number | null
-  requestSamples: boolean
-  notes: string
+  name: string
+  contact: string
+  message: string
   honeypot: string
 }
 
@@ -42,14 +37,14 @@ function storeLocal(key: string, value: unknown): void {
 export async function saveInquiry(input: InquiryInput): Promise<'remote' | 'local'> {
   if (input.honeypot.trim() !== '') return 'remote'
   const row = {
-    company_name: input.companyName.trim(),
-    vat_id: input.vatId.trim(),
-    country: input.country.trim(),
-    email: input.email.trim(),
-    herbs: input.herbs,
-    volume_kg: input.volumeKg,
-    request_samples: input.requestSamples,
-    notes: input.notes.trim(),
+    company_name: input.name.trim(),
+    vat_id: '',
+    country: '',
+    email: input.contact.trim(),
+    herbs: [],
+    volume_kg: null,
+    request_samples: false,
+    notes: input.message.trim(),
   }
   if (!supabase) {
     storeLocal('eili-local-inquiries', { ...row, savedAt: new Date().toISOString() })

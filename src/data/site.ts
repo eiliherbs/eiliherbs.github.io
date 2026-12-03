@@ -14,7 +14,7 @@ type SiteConfig = {
 /** Public contact fields stay empty until the company confirms them. */
 export const site: SiteConfig = {
   brand: 'Eili Herbs',
-  address: ['Choumniko', 'Serres', 'Northern Greece'],
+  address: ['Choumniko', '620 49', 'Serres'],
   mapQuery: 'Choumniko, Serres, Greece',
   phone: '',
   email: '',
