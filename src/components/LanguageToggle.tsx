@@ -24,7 +24,7 @@ export function LanguageToggle({ tone = 'dark' }: { tone?: 'dark' | 'light' }) {
           <button
             type="button"
             aria-pressed={current.startsWith(code)}
-            className={current.startsWith(code) ? active : idle}
+            className={`cursor-pointer ${current.startsWith(code) ? active : idle}`}
             onClick={() => choose(code)}
           >
             {t(`lang.${code}`)}
