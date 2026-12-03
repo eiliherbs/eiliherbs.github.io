@@ -127,6 +127,7 @@
     "reachPlaceholder": "z. B. info@example.com",
     "message": "Ihre Nachricht",
     "messagePlaceholder": "Schreiben Sie, welche Kräuter Sie interessieren...",
+    "privacy": "Mit dem Senden nutzen wir diese Angaben nur, um zu antworten. Lesen Sie die <privacy>Datenschutzerklärung</privacy>.",
     "submit": "Nachricht senden",
     "sending": "Senden…",
     "success": "Anfrage gespeichert. Wir antworten an die angegebene E-Mail.",
@@ -165,7 +166,8 @@
     "success": "Anfrage gespeichert. Wir prüfen sie, bevor ein Zugang ausgestellt wird.",
     "localSuccess": "Nur in diesem Browser gespeichert. Nicht an Eili Herbs gesendet.",
     "error": "Die Anfrage konnte nicht gespeichert werden.",
-    "missing": "Firma, Ansprechpartner, Land und E-Mail sind erforderlich."
+    "missing": "Firma, Ansprechpartner, Land und E-Mail sind erforderlich.",
+    "privacy": "Die Anfrage wird geprüft, bevor ein Großhandelskonto eröffnet wird. Lesen Sie die <privacy>Datenschutzerklärung</privacy>."
   },
   "portal": {
     "title": "Großhandelsportal",
@@ -224,7 +226,176 @@
   "footer": {
     "rights": "Eili Herbs. Anbau in Choumniko, Serres.",
     "note": "Großhandel. Keine therapeutischen Aussagen.",
-    "chamomilePhoto": "Kamillenfoto:"
+    "chamomilePhoto": "Kamillenfoto:",
+    "legalNav": "Rechtliches",
+    "notice": "Impressum",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "cookies": "Cookies",
+    "copyright": "© {{year}} Eili Herbs. Erstellt von Theofanis Markou."
+  },
+  "legal": {
+    "kicker": "Rechtliches",
+    "updated": "Zuletzt aktualisiert: {{date}}",
+    "back": "Zurück zur Startseite",
+    "notice": {
+      "title": "Impressum",
+      "updated": "3. Dezember 2026",
+      "sections": [
+        {
+          "heading": "Wer diese Website betreibt",
+          "paragraphs": [
+            "Diese Website wird betrieben von Eili Herbs, Choumniko, 620 49, Serres, Griechenland.",
+            "E-Mail: {{email}}. Eine Telefonnummer ist noch nicht veröffentlicht."
+          ]
+        },
+        {
+          "heading": "Was noch nicht veröffentlicht ist",
+          "paragraphs": [
+            "Rechtsform, Handelsregisternummer und Umsatzsteuer-Identifikationsnummer sind für die Veröffentlichung noch nicht bestätigt. Sie werden hier ergänzt, sobald das Unternehmen sie nennt. Bis dahin erfindet diese Seite sie nicht."
+          ]
+        },
+        {
+          "heading": "Was die Website anbietet",
+          "paragraphs": [
+            "Die Seite stellt getrocknete Kräuter für den Großhandel vor und nimmt Nachrichten und Kontoanfragen entgegen. Sie nimmt keine Zahlung an und schließt selbst keinen Kauf ab.",
+            "Die Website wurde von Theofanis Markou erstellt. Texte und Name von Eili Herbs gehören Eili Herbs, außer dem Kamillenfoto, das in der Fußzeile genannt ist."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "updated": "3. Dezember 2026",
+      "sections": [
+        {
+          "heading": "Verantwortliche Stelle",
+          "paragraphs": [
+            "Verantwortlich ist Eili Herbs, Choumniko, 620 49, Serres, Griechenland. Für Auskunft, Berichtigung oder Löschung schreiben Sie an {{email}}."
+          ]
+        },
+        {
+          "heading": "Welche Angaben erfasst werden",
+          "paragraphs": [
+            "Das Kontaktformular fragt nach Name, E-Mail oder Telefonnummer und einer Nachricht.",
+            "Eine Großhandels-Kontoanfrage fragt nach Firma, Ansprechpartner, geschäftlicher E-Mail, Land und optional nach Umsatzsteuer-ID und Notizen.",
+            "Wenn die Großhandelsanmeldung aktiv ist, gehen E-Mail und Passwort an den Anmeldedienst. Diese Website behält keine Kopie des Passworts im Formular."
+          ]
+        },
+        {
+          "heading": "Warum sie genutzt werden",
+          "paragraphs": [
+            "Die Angaben dienen der Antwort auf die Nachricht, der Prüfung einer Kontoanfrage und der vorvertraglichen Kommunikation. Rechtsgrundlagen sind Artikel 6 Absatz 1 Buchstaben b und f DSGVO.",
+            "Sie werden nicht verkauft und nicht für Werbung Dritter weitergegeben."
+          ]
+        },
+        {
+          "heading": "Wo sie gespeichert werden",
+          "paragraphs": [
+            "Solange keine Datenbank verbunden ist, bleibt eine Sendung in diesem Browser und erreicht Eili Herbs nicht. Die Seite sagt das nach dem Senden ausdrücklich.",
+            "Wenn die Datenbank verbunden ist, werden die Angaben dort gespeichert, damit die Anfrage beantwortet werden kann. Die Sprachwahl wird lokal auf Ihrem Gerät gespeichert.",
+            "Die Website liegt auf GitHub Pages. Der Anbieter kann technische Verbindungsdaten nach seiner eigenen Richtlinie verarbeiten. Wir betreiben kein eigenes Analysewerkzeug."
+          ]
+        },
+        {
+          "heading": "Wie lange sie bleiben",
+          "paragraphs": [
+            "Eine Nachricht oder Kontoanfrage bleibt so lange, wie Antwort und zugehörige Korrespondenz sie brauchen. Eine Kopie im Browser entfällt, wenn Sie die Daten dieser Website löschen."
+          ]
+        },
+        {
+          "heading": "Ihre Rechte",
+          "paragraphs": [
+            "Sie können Auskunft, Berichtigung, Löschung, Einschränkung oder Widerspruch verlangen und eine Kopie der Angaben, die wir über Sie haben.",
+            "Sie können sich auch bei der griechischen Datenschutzbehörde beschweren: www.dpa.gr."
+          ]
+        },
+        {
+          "heading": "Kinder",
+          "paragraphs": [
+            "Die Website richtet sich an gewerbliche Einkäufer und fragt keine Angaben von Kindern ab."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "updated": "3. Dezember 2026",
+      "sections": [
+        {
+          "heading": "Was diese Website ist",
+          "paragraphs": [
+            "Die Seite beschreibt getrocknete Kräuter aus Choumniko, Serres, und die Großhandelslieferung. Die Nutzung bedeutet, dass Sie diese Bedingungen lesen."
+          ]
+        },
+        {
+          "heading": "Produktangaben",
+          "paragraphs": [
+            "Die Texte beschreiben Anbau, Ernte und typische Verwendung. Sie sind keine medizinische Beratung und versprechen keine therapeutische Wirkung.",
+            "Die Seite behauptet keine Bio- oder Arzneimittelzertifizierung."
+          ]
+        },
+        {
+          "heading": "Preise und Spezifikationen",
+          "paragraphs": [
+            "Preise, Mindestmengen, Feuchte und Fracht, die als vorläufig gekennzeichnet sind, sind kein Angebot. Es gilt nur, was Eili Herbs schriftlich bestätigt."
+          ]
+        },
+        {
+          "heading": "Nachrichten und Aufträge",
+          "paragraphs": [
+            "Formular und Kontoanfrage sind Kontaktanfragen. Ein Kauf besteht erst, wenn Eili Herbs ihn schriftlich bestätigt, zum Beispiel per E-Mail.",
+            "Die Website nimmt keine Kartenzahlung an. Das Großhandelsportal erfasst, wenn es offen ist, eine Bestellung eines freigegebenen Einkäufers."
+          ]
+        },
+        {
+          "heading": "Einkäuferkonto",
+          "paragraphs": [
+            "Konten eröffnet Eili Herbs. Der Inhaber hält das Passwort geheim und gibt es nicht weiter."
+          ]
+        },
+        {
+          "heading": "Inhalte",
+          "paragraphs": [
+            "Texte und Name gehören Eili Herbs, sofern keine andere Lizenz genannt ist. Das Kamillenfoto stammt von Alain Bigou unter CC BY-SA 2.0 fr.",
+            "Die Website wurde von Theofanis Markou erstellt."
+          ]
+        },
+        {
+          "heading": "Zulässige Nutzung",
+          "paragraphs": [
+            "Senden Sie keine falschen Angaben, keine unerwünschte Massenpost und keine Inhalte, die Sie nicht senden dürfen."
+          ]
+        },
+        {
+          "heading": "Haftung und Recht",
+          "paragraphs": [
+            "Angaben erfolgen nach bestem Wissen. Eili Herbs haftet nicht für eine Entscheidung, die auf einer vorläufigen Zahl der Seite beruht.",
+            "Es gilt griechisches Recht. Zuständig sind die Gerichte von Serres, ohne zwingende Verbraucherrechte einzuschränken, wo diese gelten."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies und lokale Speicherung",
+      "updated": "3. Dezember 2026",
+      "sections": [
+        {
+          "heading": "Was wir nicht verwenden",
+          "paragraphs": [
+            "Wir setzen keine Analyse-, Werbe- oder Social-Media-Cookies. Es gibt kein Einwilligungsbanner, weil es keine solche nicht erforderliche Speicherung gibt."
+          ]
+        },
+        {
+          "heading": "Was auf Ihrem Gerät bleibt",
+          "paragraphs": [
+            "Die gewählte Sprache wird lokal gespeichert, damit der nächste Besuch in derselben Sprache öffnet.",
+            "Wenn keine Datenbank verbunden ist, bleibt eine Nachricht oder Kontoanfrage nur in diesem Browser. Sie wird nicht an Eili Herbs gesendet.",
+            "Sie können sie in den Browsereinstellungen löschen, bei den gespeicherten Daten dieser Website."
+          ]
+        }
+      ]
+    }
   },
   "notFound": {
     "title": "Diese Seite gibt es auf der Website nicht.",

@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Link } from 'react-router-dom'
+import { Trans, useTranslation } from 'react-i18next'
 import { Dialog } from '@/components/Dialog'
 import { fieldClass, primaryClass } from '@/components/ui'
 import { useAuth } from '@/lib/useAuth'
@@ -65,6 +66,16 @@ export function AccountRequestDialog() {
         </label>
         <Honeypot value={honeypot} onChange={setHoneypot} />
         {message ? <p className="text-sm leading-6">{t(message)}</p> : null}
+        <p className="text-sm leading-6 text-charcoal/70">
+          <Trans
+            i18nKey="account.privacy"
+            components={{
+              privacy: (
+                <Link className="font-semibold text-terracotta" to="/privacy" onClick={auth.closeAccount} />
+              ),
+            }}
+          />
+        </p>
         <button className={primaryClass} type="submit" disabled={busy}>
           {busy ? t('account.sending') : t('account.submit')}
         </button>

@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
-import { useNavigate } from 'react-router-dom'
-import { useTranslation } from 'react-i18next'
+import { Link, useNavigate } from 'react-router-dom'
+import { Trans, useTranslation } from 'react-i18next'
 import { Honeypot } from '@/components/AccountRequestDialog'
 import { Dialog } from '@/components/Dialog'
 import { HerbArtwork } from '@/components/HerbArtwork'
@@ -360,6 +360,14 @@ function Contact() {
         </label>
         <Honeypot value={honeypot} onChange={setHoneypot} />
         {message ? <p className="text-sm leading-6">{t(message)}</p> : null}
+        <p className="text-sm leading-6 text-charcoal/70">
+          <Trans
+            i18nKey="contact.privacy"
+            components={{
+              privacy: <Link className="font-semibold text-terracotta" to="/privacy" />,
+            }}
+          />
+        </p>
         <button className={primaryClass} type="submit" disabled={busy}>
           {busy ? t('contact.sending') : t('contact.submit')}
         </button>
