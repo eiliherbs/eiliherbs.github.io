@@ -400,7 +400,7 @@
             "Die gewählte Sprache wird lokal gespeichert, damit der nächste Besuch in derselben Sprache öffnet.",
             "Wenn keine Datenbank verbunden ist, bleibt eine Nachricht oder Kontoanfrage nur in diesem Browser. Sie wird nicht an Eili Herbs gesendet.",
             "Sie können sie in den Browsereinstellungen löschen, bei den gespeicherten Daten dieser Website.",
-            "Die Karte unten auf der Startseite wird von OpenStreetMap geladen. Dieser Dienst kann technische Daten im Browser speichern. Es ist kein Analyse- oder Werbe-Cookie von Eili Herbs."
+            "Die Karte unten auf der Startseite wird von Google Maps geladen, als Satellitenbild. Google kann eigene Cookies setzen, sobald die Karte erscheint."
           ]
         }
       ]

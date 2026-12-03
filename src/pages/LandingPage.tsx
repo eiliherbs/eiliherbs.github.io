@@ -253,7 +253,7 @@ function Estates() {
 }
 
 function Contact() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [name, setName] = useState('')
   const [contact, setContact] = useState('')
   const [note, setNote] = useState('')
@@ -372,9 +372,9 @@ function Contact() {
         </form>
       </section>
       <iframe
-        className="h-[28rem] w-full border-0 sm:h-[56rem]"
+        className="h-[28rem] w-full border-0 sm:h-[36rem]"
         title={t('contact.map')}
-        src={mapEmbedUrl()}
+        src={mapEmbedUrl(i18n.language)}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
       />

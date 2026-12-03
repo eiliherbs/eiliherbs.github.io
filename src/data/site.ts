@@ -38,14 +38,18 @@ export function shippingTierForWeight(weightKg: number): ShippingTierId {
   return 'over-1000'
 }
 
-/** OpenStreetMap frame for the village. No API key, and it is not a Google embed. */
-export function mapEmbedUrl(): string {
+/** Satellite view with road names. The iframe does not need a Maps API key. */
+export function mapEmbedUrl(language: string): string {
   const [latitude, longitude] = site.mapCenter
-  // About half a kilometre across. A wider box drops back to the plain around Nigrita.
-  const pad = 0.0025
-  const bbox = [longitude - pad, latitude - pad, longitude + pad, latitude + pad].join(',')
-  const marker = `${latitude},${longitude}`
-  return `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${encodeURIComponent(marker)}`
+  const hl = language.startsWith('de') ? 'de' : language.startsWith('en') ? 'en' : 'el'
+  const params = new URLSearchParams({
+    q: `${latitude},${longitude}`,
+    z: '17',
+    t: 'h',
+    hl,
+    output: 'embed',
+  })
+  return `https://www.google.com/maps?${params.toString()}`
 }
 
 /** Accepts a ready embed URL or a common watch URL. Returns null when the value is empty. */
