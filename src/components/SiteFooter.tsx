@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { HomeLink } from '@/components/HomeLink'
 
 const legalLinks = [
   ['/legal-notice', 'footer.notice'],
@@ -16,7 +17,9 @@ export function SiteFooter() {
     <footer className="no-print border-t border-line bg-olive text-alabaster">
       <div className="mx-auto max-w-6xl px-5 py-10">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-          <img src="/images/logo.png" alt="Eili Herbs" className="h-12 w-auto" />
+          <HomeLink className="inline-flex w-fit">
+            <img src="/images/logo.png" alt="" className="h-12 w-auto" />
+          </HomeLink>
           <div className="grid max-w-xl gap-1 text-sm text-alabaster/80">
             <p>{t('footer.rights')}</p>
             <p>{t('footer.note')}</p>

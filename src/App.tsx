@@ -30,6 +30,11 @@ function Shell() {
     description?.setAttribute('content', t('meta.description'))
   }, [i18n.language, i18n.resolvedLanguage, pageTitle, t])
 
+  useEffect(() => {
+    if (location.hash !== '') return
+    window.scrollTo(0, 0)
+  }, [location.pathname, location.hash])
+
   return (
     <div className="flex min-h-screen flex-col">
       <a className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-3 focus:py-2" href="#main">
