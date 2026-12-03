@@ -118,7 +118,7 @@
     "aside": "Jede Zusammenarbeit beginnt bei den Kräutern, die der Einkäufer sucht.",
     "placeholder": "Die Telefonnummer ist noch nicht veröffentlicht.",
     "address": "Fläche",
-    "map": "Karte öffnen",
+    "map": "Karte von Choumniko",
     "phone": "Telefon",
     "email": "E-Mail",
     "pending": "Noch zu bestätigen",
@@ -391,7 +391,7 @@
         {
           "heading": "Was wir nicht verwenden",
           "paragraphs": [
-            "Wir setzen keine Analyse-, Werbe- oder Social-Media-Cookies. Es gibt kein Einwilligungsbanner, weil es keine solche nicht erforderliche Speicherung gibt."
+            "Wir setzen keine Analyse-, Werbe- oder Social-Media-Cookies. Es gibt kein Einwilligungsbanner für Analyse oder Werbung, weil wir solche Cookies nicht verwenden."
           ]
         },
         {
@@ -399,7 +399,8 @@
           "paragraphs": [
             "Die gewählte Sprache wird lokal gespeichert, damit der nächste Besuch in derselben Sprache öffnet.",
             "Wenn keine Datenbank verbunden ist, bleibt eine Nachricht oder Kontoanfrage nur in diesem Browser. Sie wird nicht an Eili Herbs gesendet.",
-            "Sie können sie in den Browsereinstellungen löschen, bei den gespeicherten Daten dieser Website."
+            "Sie können sie in den Browsereinstellungen löschen, bei den gespeicherten Daten dieser Website.",
+            "Die Karte unten auf der Startseite wird von OpenStreetMap geladen. Dieser Dienst kann technische Daten im Browser speichern. Es ist kein Analyse- oder Werbe-Cookie von Eili Herbs."
           ]
         }
       ]

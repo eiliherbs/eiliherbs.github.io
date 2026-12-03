@@ -1,7 +1,8 @@
 type SiteConfig = {
   brand: string
   address: readonly string[]
-  mapQuery: string
+  /** Village centre, used by the embedded map. */
+  mapCenter: readonly [latitude: number, longitude: number]
   phone: string
   email: string
   contactIsPlaceholder: boolean
@@ -15,7 +16,7 @@ type SiteConfig = {
 export const site: SiteConfig = {
   brand: 'Eili Herbs',
   address: ['Choumniko', '620 49', 'Serres'],
-  mapQuery: 'Choumniko, Serres, Greece',
+  mapCenter: [40.87944, 23.58361],
   phone: '',
   email: 'info@eiliherbs.com',
   contactIsPlaceholder: true,
@@ -37,8 +38,13 @@ export function shippingTierForWeight(weightKg: number): ShippingTierId {
   return 'over-1000'
 }
 
-export function mapUrl(): string {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`
+/** OpenStreetMap frame for the village. No API key, and it is not a Google embed. */
+export function mapEmbedUrl(): string {
+  const [latitude, longitude] = site.mapCenter
+  const pad = 0.045
+  const bbox = [longitude - pad, latitude - pad, longitude + pad, latitude + pad].join(',')
+  const marker = `${latitude},${longitude}`
+  return `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${encodeURIComponent(marker)}`
 }
 
 /** Accepts a ready embed URL or a common watch URL. Returns null when the value is empty. */

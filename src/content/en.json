@@ -118,7 +118,7 @@
     "aside": "Every partnership starts from the herbs the buyer asks for.",
     "placeholder": "The phone number is not published yet.",
     "address": "Estate",
-    "map": "Open map",
+    "map": "Map of Choumniko",
     "phone": "Phone",
     "email": "Email",
     "pending": "To be confirmed",
@@ -391,7 +391,7 @@
         {
           "heading": "What we do not use",
           "paragraphs": [
-            "We do not set analytics, advertising, or social-media cookies. There is no consent banner, because there is no such non-essential storage."
+            "We do not set analytics, advertising, or social-media cookies. There is no consent banner for analytics or advertising, because we do not use those cookies."
           ]
         },
         {
@@ -399,7 +399,8 @@
           "paragraphs": [
             "The language you choose is stored locally so the next visit opens in the same language.",
             "If the database is not connected, a message or account request you submit stays only in this browser. It is not sent to Eili Herbs.",
-            "You can remove it from the browser settings, in this site’s stored data."
+            "You can remove it from the browser settings, in this site’s stored data.",
+            "The map at the bottom of the homepage is loaded from OpenStreetMap. That service may store technical data in the browser. It is not an analytics or advertising cookie set by Eili Herbs."
           ]
         }
       ]

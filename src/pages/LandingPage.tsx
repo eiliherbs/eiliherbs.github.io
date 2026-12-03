@@ -6,7 +6,7 @@ import { Dialog } from '@/components/Dialog'
 import { HerbArtwork } from '@/components/HerbArtwork'
 import { fieldClass, ghostLightClass, lightClass, primaryClass, secondaryClass } from '@/components/ui'
 import { herbs, type HerbId, type HerbRecord } from '@/data/catalog'
-import { mapUrl, site, toEmbedUrl } from '@/data/site'
+import { mapEmbedUrl, site, toEmbedUrl } from '@/data/site'
 import { useAuth } from '@/lib/useAuth'
 import { saveInquiry } from '@/lib/inquiries'
 
@@ -291,87 +291,93 @@ function Contact() {
   }
 
   return (
-    <section id="contact" className="mx-auto grid max-w-6xl gap-12 px-5 py-20 lg:grid-cols-[0.8fr_1.2fr]">
-      <div>
-        <p className="text-xs font-semibold tracking-[0.2em] text-terracotta uppercase">{t('contact.eyebrow')}</p>
-        <h2 className="mt-3 font-serif text-4xl text-olive sm:text-5xl">{t('contact.title')}</h2>
-        <p className="mt-5 leading-7 text-charcoal/80">{t('contact.body')}</p>
-        <p className="mt-4 leading-7 text-charcoal/80">{t('contact.aside')}</p>
-        {site.contactIsPlaceholder ? (
-          <p className="mt-4 rounded-md border border-gold/50 bg-gold/10 px-4 py-3 text-sm">{t('contact.placeholder')}</p>
-        ) : null}
-        <dl className="mt-8 grid gap-4 text-sm">
-          <div>
-            <dt className="font-semibold">{t('contact.address')}</dt>
-            <dd>{site.address.join(', ')}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold">{t('contact.phone')}</dt>
-            <dd>{site.phone || t('contact.pending')}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold">{t('contact.email')}</dt>
-            <dd>
-              {site.email ? (
-                <a className="font-semibold text-terracotta" href={`mailto:${site.email}`}>
-                  {site.email}
-                </a>
-              ) : (
-                t('contact.pending')
-              )}
-            </dd>
-          </div>
-        </dl>
-        <a className="mt-6 inline-flex text-sm font-semibold text-terracotta" href={mapUrl()} target="_blank" rel="noreferrer">
-          {t('contact.map')}
-        </a>
-      </div>
-      <form className="grid gap-4 rounded-2xl border border-line bg-white p-6" onSubmit={(event) => void onSubmit(event)}>
-        <label className="grid gap-1 text-sm font-medium">
-          {t('contact.name')}
-          <input
-            className={fieldClass}
-            required
-            placeholder={t('contact.namePlaceholder')}
-            value={name}
-            onChange={(event) => setName(event.target.value)}
-          />
-        </label>
-        <label className="grid gap-1 text-sm font-medium">
-          {t('contact.reach')}
-          <input
-            className={fieldClass}
-            required
-            placeholder={t('contact.reachPlaceholder')}
-            value={contact}
-            onChange={(event) => setContact(event.target.value)}
-          />
-        </label>
-        <label className="grid gap-1 text-sm font-medium">
-          {t('contact.message')}
-          <textarea
-            className={fieldClass}
-            rows={4}
-            required
-            placeholder={t('contact.messagePlaceholder')}
-            value={note}
-            onChange={(event) => setNote(event.target.value)}
-          />
-        </label>
-        <Honeypot value={honeypot} onChange={setHoneypot} />
-        {message ? <p className="text-sm leading-6">{t(message)}</p> : null}
-        <p className="text-sm leading-6 text-charcoal/70">
-          <Trans
-            i18nKey="contact.privacy"
-            components={{
-              privacy: <Link className="font-semibold text-terracotta" to="/privacy" />,
-            }}
-          />
-        </p>
-        <button className={primaryClass} type="submit" disabled={busy}>
-          {busy ? t('contact.sending') : t('contact.submit')}
-        </button>
-      </form>
-    </section>
+    <>
+      <section id="contact" className="mx-auto grid max-w-6xl gap-12 px-5 py-20 lg:grid-cols-[0.8fr_1.2fr]">
+        <div>
+          <p className="text-xs font-semibold tracking-[0.2em] text-terracotta uppercase">{t('contact.eyebrow')}</p>
+          <h2 className="mt-3 font-serif text-4xl text-olive sm:text-5xl">{t('contact.title')}</h2>
+          <p className="mt-5 leading-7 text-charcoal/80">{t('contact.body')}</p>
+          <p className="mt-4 leading-7 text-charcoal/80">{t('contact.aside')}</p>
+          {site.contactIsPlaceholder ? (
+            <p className="mt-4 rounded-md border border-gold/50 bg-gold/10 px-4 py-3 text-sm">{t('contact.placeholder')}</p>
+          ) : null}
+          <dl className="mt-8 grid gap-4 text-sm">
+            <div>
+              <dt className="font-semibold">{t('contact.address')}</dt>
+              <dd>{site.address.join(', ')}</dd>
+            </div>
+            <div>
+              <dt className="font-semibold">{t('contact.phone')}</dt>
+              <dd>{site.phone || t('contact.pending')}</dd>
+            </div>
+            <div>
+              <dt className="font-semibold">{t('contact.email')}</dt>
+              <dd>
+                {site.email ? (
+                  <a className="font-semibold text-terracotta" href={`mailto:${site.email}`}>
+                    {site.email}
+                  </a>
+                ) : (
+                  t('contact.pending')
+                )}
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <form className="grid gap-4 rounded-2xl border border-line bg-white p-6" onSubmit={(event) => void onSubmit(event)}>
+          <label className="grid gap-1 text-sm font-medium">
+            {t('contact.name')}
+            <input
+              className={fieldClass}
+              required
+              placeholder={t('contact.namePlaceholder')}
+              value={name}
+              onChange={(event) => setName(event.target.value)}
+            />
+          </label>
+          <label className="grid gap-1 text-sm font-medium">
+            {t('contact.reach')}
+            <input
+              className={fieldClass}
+              required
+              placeholder={t('contact.reachPlaceholder')}
+              value={contact}
+              onChange={(event) => setContact(event.target.value)}
+            />
+          </label>
+          <label className="grid gap-1 text-sm font-medium">
+            {t('contact.message')}
+            <textarea
+              className={fieldClass}
+              rows={4}
+              required
+              placeholder={t('contact.messagePlaceholder')}
+              value={note}
+              onChange={(event) => setNote(event.target.value)}
+            />
+          </label>
+          <Honeypot value={honeypot} onChange={setHoneypot} />
+          {message ? <p className="text-sm leading-6">{t(message)}</p> : null}
+          <p className="text-sm leading-6 text-charcoal/70">
+            <Trans
+              i18nKey="contact.privacy"
+              components={{
+                privacy: <Link className="font-semibold text-terracotta" to="/privacy" />,
+              }}
+            />
+          </p>
+          <button className={primaryClass} type="submit" disabled={busy}>
+            {busy ? t('contact.sending') : t('contact.submit')}
+          </button>
+        </form>
+      </section>
+      <iframe
+        className="h-80 w-full border-0 sm:h-[28rem]"
+        title={t('contact.map')}
+        src={mapEmbedUrl()}
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+      />
+    </>
   )
 }
