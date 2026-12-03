@@ -1,4 +1,4 @@
-export const herbIds = ['mountain-tea', 'oregano', 'sage', 'linden', 'pennyroyal', 'chamomile', 'thyme'] as const
+export const herbIds = ['mountain-tea', 'oregano', 'sage', 'linden', 'pennyroyal', 'chamomile'] as const
 export type HerbId = (typeof herbIds)[number]
 
 export const herbForms = ['whole', 'rubbed', 'flower-heads'] as const
@@ -100,18 +100,6 @@ export const herbs: readonly HerbRecord[] = [
     moqKg: 10,
     incrementKg: 5,
     stockStatus: 'seasonal',
-    figuresArePlaceholder: true,
-  },
-  {
-    id: 'thyme',
-    latinName: 'Thymus vulgaris',
-    greekName: 'Θυμάρι',
-    forms: ['rubbed', 'whole'],
-    packagingKg: [10, 25],
-    pricePerKgEur: 12,
-    moqKg: 10,
-    incrementKg: 5,
-    stockStatus: 'available',
     figuresArePlaceholder: true,
   },
 ]
