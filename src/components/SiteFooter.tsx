@@ -16,7 +16,7 @@ export function SiteFooter() {
     <footer className="no-print border-t border-line bg-olive text-alabaster">
       <div className="mx-auto max-w-6xl px-5 py-10">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-          <img src="/images/logo.png" alt="Είλη" className="h-12 w-auto" />
+          <img src="/images/logo.png" alt="Eili Herbs" className="h-12 w-auto" />
           <div className="grid max-w-xl gap-1 text-sm text-alabaster/80">
             <p>{t('footer.rights')}</p>
             <p>{t('footer.note')}</p>

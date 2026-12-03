@@ -137,8 +137,7 @@ function Catalog() {
           <article key={herb.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
             <HerbArtwork id={herb.id} alt={t(`catalog.${herb.id}Name`)} />
             <div className="flex flex-1 flex-col p-5">
-              <p className="text-xs tracking-[0.14em] text-terracotta uppercase">{herb.greekName}</p>
-              <h3 className="mt-2 font-serif text-3xl leading-none text-olive">{t(`catalog.${herb.id}Name`)}</h3>
+              <h3 className="font-serif text-3xl leading-none text-olive">{t(`catalog.${herb.id}Name`)}</h3>
               <p className="mt-2 text-sm italic text-charcoal/70">{herb.latinName}</p>
               <p className="mt-3 flex-1 text-sm leading-6">{t(`catalog.${herb.id}Summary`)}</p>
               <p className="mt-3 text-xs font-semibold tracking-wide text-olive/70">
