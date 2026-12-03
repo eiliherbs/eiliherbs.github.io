@@ -33,9 +33,12 @@ dialog {
   margin: auto;
   border: 0;
   padding: 0;
-  max-width: calc(100% - 2rem);
-  background: transparent;
-  color: inherit;
+  width: min(26rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  background: var(--color-alabaster);
+  color: var(--color-charcoal);
+  border-radius: 1rem;
 }
 
 /* Tailwind preflight can override the browser default that hides a closed dialog. */

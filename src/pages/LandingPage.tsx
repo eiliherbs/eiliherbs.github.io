@@ -180,7 +180,7 @@ function Spec({ herb, onOrder }: { herb: HerbRecord; onOrder: () => void }) {
         </div>
       </dl>
       <p>{t('catalog.batchSheet')}</p>
-      <button type="button" className={primaryClass} onClick={onOrder}>
+      <button type="button" className={`${primaryClass} justify-self-start`} onClick={onOrder}>
         {t('catalog.order')}
       </button>
     </div>
