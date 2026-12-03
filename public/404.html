@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Eili Herbs</title>
+    <script>
+      if (location.pathname !== '/') {
+        var path = location.pathname + location.search + location.hash
+        location.replace('/?redirect=' + encodeURIComponent(path))
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

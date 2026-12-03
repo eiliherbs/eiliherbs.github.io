@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Χονδρική προμήθεια αρωματικών βοτάνων από το Χουμνικό Σερρών, στη Βόρεια Ελλάδα."
+    />
+    <title>Eili Herbs</title>
+    <!--
+      GitHub Pages has no SPA fallback. public/404.html redirects deep links to
+      /?redirect=/path, and this script restores the path before React Router starts.
+      It must stay above the module script. Only same-site paths are accepted.
+    -->
+    <script>
+      ;(function () {
+        var params = new URLSearchParams(window.location.search)
+        var redirect = params.get('redirect')
+        if (
+          !redirect ||
+          redirect.charAt(0) !== '/' ||
+          redirect.charAt(1) === '/' ||
+          redirect.charAt(1) === '\\' ||
+          redirect.indexOf('redirect=') !== -1
+        ) {
+          return
+        }
+        window.history.replaceState(null, '', redirect)
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
