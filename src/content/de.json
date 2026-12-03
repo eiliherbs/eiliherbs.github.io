@@ -107,7 +107,7 @@
     "title": "Schreiben Sie uns",
     "body": "Interesse an Einzelhandel oder Großhandel? Senden Sie uns eine Nachricht.",
     "aside": "Wir sind da für Fragen zu den Produkten.",
-    "placeholder": "Telefon und öffentliche E-Mail sind noch nicht veröffentlicht. Sie erscheinen hier, sobald das Unternehmen sie bestätigt.",
+    "placeholder": "Die Telefonnummer ist noch nicht veröffentlicht.",
     "address": "Fläche",
     "map": "Karte öffnen",
     "phone": "Telefon",
@@ -223,7 +223,8 @@
   },
   "footer": {
     "rights": "Eili Herbs. Anbau in Choumniko, Serres.",
-    "note": "Großhandel. Keine therapeutischen Aussagen."
+    "note": "Großhandel. Keine therapeutischen Aussagen.",
+    "chamomilePhoto": "Kamillenfoto:"
   },
   "notFound": {
     "title": "Diese Seite gibt es auf der Website nicht.",

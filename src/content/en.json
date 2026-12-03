@@ -107,7 +107,7 @@
     "title": "Get in touch",
     "body": "Interested in retail or wholesale supply? Send us a message.",
     "aside": "We are here for questions about the products.",
-    "placeholder": "Phone and public email are not published yet. They will appear here after the company confirms them.",
+    "placeholder": "The phone number is not published yet.",
     "address": "Estate",
     "map": "Open map",
     "phone": "Phone",
@@ -223,7 +223,8 @@
   },
   "footer": {
     "rights": "Eili Herbs. Cultivation in Choumniko, Serres.",
-    "note": "Wholesale supply. No therapeutic claims."
+    "note": "Wholesale supply. No therapeutic claims.",
+    "chamomilePhoto": "Chamomile photograph:"
   },
   "notFound": {
     "title": "This page is not on the site.",

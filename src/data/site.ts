@@ -11,13 +11,13 @@ type SiteConfig = {
   videoLoopSrc: string
 }
 
-/** Public contact fields stay empty until the company confirms them. */
+/** The phone stays empty until the company confirms it. */
 export const site: SiteConfig = {
   brand: 'Eili Herbs',
   address: ['Choumniko', '620 49', 'Serres'],
   mapQuery: 'Choumniko, Serres, Greece',
   phone: '',
-  email: '',
+  email: 'info@eiliherbs.com',
   contactIsPlaceholder: true,
   videoEmbedUrl: '',
   videoLoopSrc: '',

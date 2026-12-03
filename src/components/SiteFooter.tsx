@@ -9,6 +9,16 @@ export function SiteFooter() {
         <div className="grid gap-1 text-alabaster/80">
           <p>{t('footer.rights')}</p>
           <p>{t('footer.note')}</p>
+          <p>
+            {t('footer.chamomilePhoto')}{' '}
+            <a className="underline" href="https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_flower_(09).jpg">
+              Alain Bigou
+            </a>
+            {', '}
+            <a className="underline" href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">
+              CC BY-SA 2.0 fr
+            </a>
+          </p>
         </div>
       </div>
     </footer>

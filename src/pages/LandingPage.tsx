@@ -299,7 +299,15 @@ function Contact() {
           </div>
           <div>
             <dt className="font-semibold">{t('contact.email')}</dt>
-            <dd>{site.email || t('contact.pending')}</dd>
+            <dd>
+              {site.email ? (
+                <a className="font-semibold text-terracotta" href={`mailto:${site.email}`}>
+                  {site.email}
+                </a>
+              ) : (
+                t('contact.pending')
+              )}
+            </dd>
           </div>
         </dl>
         <a className="mt-6 inline-flex text-sm font-semibold text-terracotta" href={mapUrl()} target="_blank" rel="noreferrer">
