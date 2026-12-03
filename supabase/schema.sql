@@ -241,5 +241,8 @@ insert into public.products (
   ('mountain-tea', 'Sideritis scardica', 18.00, 10, 5, array['whole', 'rubbed'], array[10, 25], 'seasonal', true),
   ('oregano', 'Origanum vulgare subsp. hirtum', 9.00, 25, 5, array['rubbed', 'whole'], array[10, 25], 'available', true),
   ('thyme', 'Thymus vulgaris', 12.00, 10, 5, array['rubbed', 'whole'], array[10, 25], 'available', true),
+  ('sage', 'Salvia fruticosa', 12.00, 10, 5, array['whole', 'rubbed'], array[10, 25], 'seasonal', true),
+  ('linden', 'Tilia spp.', 12.00, 10, 5, array['flower-heads'], array[10, 25], 'seasonal', true),
+  ('pennyroyal', 'Mentha pulegium', 12.00, 10, 5, array['rubbed', 'whole'], array[10, 25], 'seasonal', true),
   ('chamomile', 'Matricaria chamomilla', 22.00, 10, 5, array['flower-heads'], array[10, 25], 'seasonal', true)
 on conflict (id) do nothing;

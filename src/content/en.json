@@ -56,7 +56,7 @@
   "catalog": {
     "eyebrow": "Harvest",
     "title": "Our herbs",
-    "intro": "Mountain tea, oregano, thyme, and chamomile from the fields in Choumniko.",
+    "intro": "Mountain tea, oregano, sage, linden, pennyroyal, chamomile, and thyme from the fields in Choumniko.",
     "placeholder": "Moisture, prices, and minimums are placeholders until the current specification sheet is published.",
     "viewSpecs": "View specifications",
     "order": "Order wholesale (B2B)",
@@ -84,6 +84,18 @@
     "oreganoSummary": "Dried in the shade, with a strong aroma for Mediterranean cooking.",
     "oreganoSeason": "Summer",
     "oreganoUse": "Rubbed or whole leaf for kitchens, blenders, and food manufacturers.",
+    "sageName": "Sage",
+    "sageSummary": "Dried sage leaf for cooking and for an infusion.",
+    "sageSeason": "Spring to summer",
+    "sageUse": "Leaf for cooking and an infusion.",
+    "lindenName": "Linden",
+    "lindenSummary": "Linden flowers and bracts for an infusion.",
+    "lindenSeason": "Early summer",
+    "lindenUse": "Flowers for an infusion.",
+    "pennyroyalName": "Wild mint (pennyroyal)",
+    "pennyroyalSummary": "Dried pennyroyal, as named on the pack.",
+    "pennyroyalSeason": "Summer",
+    "pennyroyalUse": "Dried herb for an infusion.",
     "thymeName": "Thyme",
     "thymeSummary": "For roasts, sauces, and a hot infusion.",
     "thymeSeason": "Late spring to early summer",
@@ -226,7 +238,6 @@
   "footer": {
     "rights": "Eili Herbs. Cultivation in Choumniko, Serres.",
     "note": "Wholesale supply. No therapeutic claims.",
-    "chamomilePhoto": "Chamomile photograph:",
     "legalNav": "Legal",
     "notice": "Legal notice",
     "privacy": "Privacy policy",
@@ -259,7 +270,7 @@
           "heading": "What the site offers",
           "paragraphs": [
             "The site presents dried herbs for wholesale supply and accepts messages and account requests. It does not take payment and it does not complete a sale by itself.",
-            "The website was created by Theofanis Markou. The Eili Herbs texts and name belong to Eili Herbs, except the chamomile photograph credited in the footer."
+            "The website was created by Theofanis Markou. The texts, product photographs, and name belong to Eili Herbs."
           ]
         }
       ]
@@ -357,7 +368,7 @@
         {
           "heading": "Content",
           "paragraphs": [
-            "The texts and the name belong to Eili Herbs unless another licence is stated. The chamomile photograph is by Alain Bigou under CC BY-SA 2.0 fr.",
+            "The texts, product photographs, and name belong to Eili Herbs.",
             "The website was created by Theofanis Markou."
           ]
         },

@@ -16,20 +16,10 @@ export function SiteFooter() {
     <footer className="no-print border-t border-line bg-olive text-alabaster">
       <div className="mx-auto max-w-6xl px-5 py-10">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-          <p className="font-serif text-xl tracking-[0.18em]">EILI HERBS</p>
+          <img src="/images/logo.png" alt="Είλη" className="h-12 w-auto" />
           <div className="grid max-w-xl gap-1 text-sm text-alabaster/80">
             <p>{t('footer.rights')}</p>
             <p>{t('footer.note')}</p>
-            <p>
-              {t('footer.chamomilePhoto')}{' '}
-              <a className="underline" href="https://commons.wikimedia.org/wiki/File:Matricaria_chamomilla_flower_(09).jpg">
-                Alain Bigou
-              </a>
-              {', '}
-              <a className="underline" href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">
-                CC BY-SA 2.0 fr
-              </a>
-            </p>
           </div>
         </div>
         <nav className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label={t('footer.legalNav')}>

@@ -132,7 +132,7 @@ function Catalog() {
       <h2 className="mt-3 font-serif text-4xl text-olive sm:text-5xl">{t('catalog.title')}</h2>
       <p className="mt-5 max-w-3xl leading-7 text-charcoal/80">{t('catalog.intro')}</p>
       <p className="mt-4 max-w-3xl rounded-md border border-gold/50 bg-gold/10 px-4 py-3 text-sm">{t('catalog.placeholder')}</p>
-      <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {herbs.map((herb) => (
           <article key={herb.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-white">
             <HerbArtwork id={herb.id} alt={t(`catalog.${herb.id}Name`)} />

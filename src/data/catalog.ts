@@ -1,4 +1,4 @@
-export const herbIds = ['mountain-tea', 'oregano', 'thyme', 'chamomile'] as const
+export const herbIds = ['mountain-tea', 'oregano', 'sage', 'linden', 'pennyroyal', 'chamomile', 'thyme'] as const
 export type HerbId = (typeof herbIds)[number]
 
 export const herbForms = ['whole', 'rubbed', 'flower-heads'] as const
@@ -25,6 +25,9 @@ export type HerbRecord = {
  * Prices, moisture, and minimums are placeholders. They are not a public offer.
  * Greek oregano is listed as Origanum vulgare subsp. hirtum, the taxon grown
  * for the culinary herb, rather than the broader Origanum vulgare.
+ * Sage uses Salvia fruticosa, the usual Greek φασκόμηλο. Linden stays at
+ * genus level because the box does not name a Tilia species. Pennyroyal is
+ * Mentha pulegium, the plant named φλισκούνι on the pack.
  */
 export const herbs: readonly HerbRecord[] = [
   {
@@ -52,15 +55,39 @@ export const herbs: readonly HerbRecord[] = [
     figuresArePlaceholder: true,
   },
   {
-    id: 'thyme',
-    latinName: 'Thymus vulgaris',
-    greekName: 'Θυμάρι',
+    id: 'sage',
+    latinName: 'Salvia fruticosa',
+    greekName: 'Φασκόμηλο',
+    forms: ['whole', 'rubbed'],
+    packagingKg: [10, 25],
+    pricePerKgEur: 12,
+    moqKg: 10,
+    incrementKg: 5,
+    stockStatus: 'seasonal',
+    figuresArePlaceholder: true,
+  },
+  {
+    id: 'linden',
+    latinName: 'Tilia spp.',
+    greekName: 'Φλαμούρι',
+    forms: ['flower-heads'],
+    packagingKg: [10, 25],
+    pricePerKgEur: 12,
+    moqKg: 10,
+    incrementKg: 5,
+    stockStatus: 'seasonal',
+    figuresArePlaceholder: true,
+  },
+  {
+    id: 'pennyroyal',
+    latinName: 'Mentha pulegium',
+    greekName: 'Φλισκούνι',
     forms: ['rubbed', 'whole'],
     packagingKg: [10, 25],
     pricePerKgEur: 12,
     moqKg: 10,
     incrementKg: 5,
-    stockStatus: 'available',
+    stockStatus: 'seasonal',
     figuresArePlaceholder: true,
   },
   {
@@ -73,6 +100,18 @@ export const herbs: readonly HerbRecord[] = [
     moqKg: 10,
     incrementKg: 5,
     stockStatus: 'seasonal',
+    figuresArePlaceholder: true,
+  },
+  {
+    id: 'thyme',
+    latinName: 'Thymus vulgaris',
+    greekName: 'Θυμάρι',
+    forms: ['rubbed', 'whole'],
+    packagingKg: [10, 25],
+    pricePerKgEur: 12,
+    moqKg: 10,
+    incrementKg: 5,
+    stockStatus: 'available',
     figuresArePlaceholder: true,
   },
 ]

@@ -56,7 +56,7 @@
   "catalog": {
     "eyebrow": "Ernte",
     "title": "Unsere Kräuter",
-    "intro": "Bergtee, Oregano, Thymian und Kamille von den Feldern in Choumniko.",
+    "intro": "Bergtee, Oregano, Salbei, Linde, Polei, Kamille und Thymian von den Feldern in Choumniko.",
     "placeholder": "Feuchte, Preise und Mindestmengen sind Platzhalter, bis das aktuelle Spezifikationsblatt vorliegt.",
     "viewSpecs": "Spezifikation",
     "order": "Großhandel bestellen (B2B)",
@@ -84,6 +84,18 @@
     "oreganoSummary": "Im Schatten getrocknet, mit kräftigem Aroma für die mediterrane Küche.",
     "oreganoSeason": "Sommer",
     "oreganoUse": "Geriebenes oder ganzes Blatt für Küchen, Mischbetriebe und Lebensmittelhersteller.",
+    "sageName": "Salbei",
+    "sageSummary": "Getrocknetes Salbeiblatt zum Kochen und für einen Aufguss.",
+    "sageSeason": "Frühling bis Sommer",
+    "sageUse": "Blatt zum Kochen und für einen Aufguss.",
+    "lindenName": "Linde",
+    "lindenSummary": "Lindenblüten und Hochblätter für einen Aufguss.",
+    "lindenSeason": "Frühsommer",
+    "lindenUse": "Blüten für einen Aufguss.",
+    "pennyroyalName": "Wilde Minze (Polei)",
+    "pennyroyalSummary": "Getrockneter Polei, wie auf der Packung angegeben.",
+    "pennyroyalSeason": "Sommer",
+    "pennyroyalUse": "Getrocknetes Kraut für einen Aufguss.",
     "thymeName": "Thymian",
     "thymeSummary": "Für Braten, Saucen und einen heißen Aufguss.",
     "thymeSeason": "Spätes Frühjahr bis Frühsommer",
@@ -226,7 +238,6 @@
   "footer": {
     "rights": "Eili Herbs. Anbau in Choumniko, Serres.",
     "note": "Großhandel. Keine therapeutischen Aussagen.",
-    "chamomilePhoto": "Kamillenfoto:",
     "legalNav": "Rechtliches",
     "notice": "Impressum",
     "privacy": "Datenschutz",
@@ -259,7 +270,7 @@
           "heading": "Was die Website anbietet",
           "paragraphs": [
             "Die Seite stellt getrocknete Kräuter für den Großhandel vor und nimmt Nachrichten und Kontoanfragen entgegen. Sie nimmt keine Zahlung an und schließt selbst keinen Kauf ab.",
-            "Die Website wurde von Theofanis Markou erstellt. Texte und Name von Eili Herbs gehören Eili Herbs, außer dem Kamillenfoto, das in der Fußzeile genannt ist."
+            "Die Website wurde von Theofanis Markou erstellt. Texte, Produktfotos und Name gehören Eili Herbs."
           ]
         }
       ]
@@ -357,7 +368,7 @@
         {
           "heading": "Inhalte",
           "paragraphs": [
-            "Texte und Name gehören Eili Herbs, sofern keine andere Lizenz genannt ist. Das Kamillenfoto stammt von Alain Bigou unter CC BY-SA 2.0 fr.",
+            "Texte, Produktfotos und Name gehören Eili Herbs.",
             "Die Website wurde von Theofanis Markou erstellt."
           ]
         },

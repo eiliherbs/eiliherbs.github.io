@@ -23,8 +23,8 @@ export function SiteHeader() {
   return (
     <header className="no-print sticky top-0 z-40 border-b border-line/80 bg-alabaster/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
-        <Link to="/" className="font-serif text-lg tracking-[0.22em] text-olive" aria-label={t('nav.home')}>
-          EILI HERBS
+        <Link to="/" className="inline-flex shrink-0 items-center rounded-md bg-olive-deep px-3 py-1.5" aria-label={t('nav.home')}>
+          <img src="/images/logo.png" alt="" className="h-11 w-auto" />
         </Link>
         <nav className="hidden items-center gap-6 text-sm text-charcoal/80 lg:flex" aria-label={t('nav.menu')}>
           {links.map(([href, key]) => (
