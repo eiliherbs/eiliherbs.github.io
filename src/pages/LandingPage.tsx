@@ -372,7 +372,7 @@ function Contact() {
         </form>
       </section>
       <iframe
-        className="h-80 w-full border-0 sm:h-[28rem]"
+        className="h-[28rem] w-full border-0 sm:h-[56rem]"
         title={t('contact.map')}
         src={mapEmbedUrl()}
         loading="lazy"

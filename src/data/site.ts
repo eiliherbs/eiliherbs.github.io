@@ -41,7 +41,8 @@ export function shippingTierForWeight(weightKg: number): ShippingTierId {
 /** OpenStreetMap frame for the village. No API key, and it is not a Google embed. */
 export function mapEmbedUrl(): string {
   const [latitude, longitude] = site.mapCenter
-  const pad = 0.045
+  // About half a kilometre across. A wider box drops back to the plain around Nigrita.
+  const pad = 0.0025
   const bbox = [longitude - pad, latitude - pad, longitude + pad, latitude + pad].join(',')
   const marker = `${latitude},${longitude}`
   return `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${encodeURIComponent(marker)}`
