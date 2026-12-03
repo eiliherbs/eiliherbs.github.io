@@ -28,17 +28,17 @@
     "inquiry": "Großhandelsanfrage"
   },
   "heritage": {
-    "eyebrow": "Ort",
-    "title": "Das Land von Choumniko",
-    "lead": "Die Felder liegen in Choumniko, Serres, an den Hängen des Vertiskos.",
-    "body": "Die Ernte erfolgt von Hand zur passenden Zeit, und die Trocknung geschieht natürlich im Schatten.",
-    "placeholder": "Auf den Feldern werden keine chemischen Pflanzenschutzmittel verwendet. Höhe und Bodenbeschaffenheit sind noch nicht veröffentlicht.",
-    "placeTitle": "Ort",
-    "placeText": "Choumniko, PLZ 620 49, Serres.",
-    "cropsTitle": "Ernte",
-    "cropsText": "Pflücken von Hand, in der Zeit, die zu jeder Pflanze passt.",
-    "supplyTitle": "Trocknung",
-    "supplyText": "Natürliche Trocknung im Schatten, damit das Aroma bleibt."
+    "title": "Das historische Land von Choumniko",
+    "lead": "Ein Ort mit reichem byzantinischem Erbe und einem eigenen Mikroklima",
+    "historyTab": "Geschichte & Wurzeln",
+    "historyTitle": "Jahrhunderte byzantinischer Tradition",
+    "historyText": "Choumniko in Serres ist eine historische Siedlung, die mit der byzantinischen Familie Choumnos verbunden ist. Dieses Land wird seit dem 13. Jahrhundert ununterbrochen bebaut und gibt von Generation zu Generation Ernten von außergewöhnlicher Qualität.",
+    "climateTab": "Das Mikroklima",
+    "climateTitle": "An den Hängen des Vertiskos",
+    "climateText": "Auf 140 Metern Höhe ist das Dorf von einer grünen, halbgebirgigen Landschaft umgeben. Die klare Umgebung und die Zusammensetzung des Bodens geben den Kräutern eine hohe Konzentration an ätherischen Ölen und ein kräftiges Aroma.",
+    "harvestTab": "Die Ernte",
+    "harvestTitle": "Von Hand gesammelt",
+    "harvestText": "Auf unseren Feldern verwenden wir keine Chemikalien oder Pestizide. Die Ernte erfolgt sorgfältig von Hand zur passenden Zeit, und die Trocknung geschieht natürlich im Schatten."
   },
   "uses": {
     "eyebrow": "Küche und Betrieb",

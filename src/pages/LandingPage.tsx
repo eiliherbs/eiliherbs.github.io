@@ -50,25 +50,37 @@ function Hero() {
 
 function Heritage() {
   const { t } = useTranslation()
-  const points = [
-    ['heritage.placeTitle', 'heritage.placeText'],
-    ['heritage.cropsTitle', 'heritage.cropsText'],
-    ['heritage.supplyTitle', 'heritage.supplyText'],
-  ] as const
+  const tabs = ['history', 'climate', 'harvest'] as const
+  const [tab, setTab] = useState<(typeof tabs)[number]>('history')
+
   return (
     <section id="heritage" className="mx-auto max-w-6xl px-5 py-20">
-      <p className="text-xs font-semibold tracking-[0.2em] text-terracotta uppercase">{t('heritage.eyebrow')}</p>
-      <h2 className="mt-3 max-w-2xl font-serif text-4xl text-olive sm:text-5xl">{t('heritage.title')}</h2>
-      <p className="mt-6 max-w-3xl text-lg leading-8">{t('heritage.lead')}</p>
-      <p className="mt-4 max-w-3xl leading-7 text-charcoal/80">{t('heritage.body')}</p>
-      <p className="mt-6 max-w-3xl rounded-md border border-gold/50 bg-gold/10 px-4 py-3 text-sm">{t('heritage.placeholder')}</p>
-      <div className="mt-10 grid gap-4 md:grid-cols-3">
-        {points.map(([title, body]) => (
-          <article key={title} className="rounded-2xl border border-line bg-white p-6">
-            <h3 className="font-serif text-2xl text-olive">{t(title)}</h3>
-            <p className="mt-3 text-sm leading-6 text-charcoal/80">{t(body)}</p>
-          </article>
-        ))}
+      <h2 className="text-center font-serif text-4xl text-olive sm:text-5xl">{t('heritage.title')}</h2>
+      <p className="mx-auto mt-4 max-w-2xl text-center leading-7 text-charcoal/70">{t('heritage.lead')}</p>
+      <div className="mt-10 grid items-center gap-8 rounded-3xl border border-line bg-white p-6 md:grid-cols-2 md:p-10">
+        <div>
+          <div className="flex flex-wrap gap-2" role="tablist" aria-label={t('heritage.title')}>
+            {tabs.map((id) => (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={tab === id}
+                className={
+                  tab === id
+                    ? 'rounded-full bg-olive px-4 py-2 text-sm font-semibold text-alabaster'
+                    : 'rounded-full px-4 py-2 text-sm font-medium text-charcoal/70'
+                }
+                onClick={() => setTab(id)}
+              >
+                {t(`heritage.${id}Tab`)}
+              </button>
+            ))}
+          </div>
+          <h3 className="mt-8 font-serif text-2xl text-olive">{t(`heritage.${tab}Title`)}</h3>
+          <p className="mt-4 leading-7 text-charcoal/80">{t(`heritage.${tab}Text`)}</p>
+        </div>
+        <img src="/images/estate.jpg" alt="" className="aspect-[4/3] w-full rounded-2xl object-cover" />
       </div>
     </section>
   )

@@ -28,17 +28,17 @@
     "inquiry": "Wholesale inquiry"
   },
   "heritage": {
-    "eyebrow": "Place",
-    "title": "The land of Choumniko",
-    "lead": "The fields are in Choumniko, Serres, on the foothills of Vertiskos.",
-    "body": "The harvest is done carefully by hand in the right season, and drying takes place naturally in the shade.",
-    "placeholder": "The fields are grown without chemical pesticides. Elevation and soil composition are not published yet.",
-    "placeTitle": "Location",
-    "placeText": "Choumniko, P.C. 620 49, Serres.",
-    "cropsTitle": "Harvest",
-    "cropsText": "Hand picking, in the season that suits each plant.",
-    "supplyTitle": "Drying",
-    "supplyText": "Natural drying in the shade, so the aroma remains."
+    "title": "The historic land of Choumniko",
+    "lead": "A place with a rich Byzantine heritage and a distinct microclimate",
+    "historyTab": "History & roots",
+    "historyTitle": "Centuries of Byzantine tradition",
+    "historyText": "Choumniko in Serres is a historic settlement linked to the Byzantine Choumnos family. This land has been cultivated without interruption since the 13th century, offering produce of exceptional quality from one generation to the next.",
+    "climateTab": "The microclimate",
+    "climateTitle": "On the foothills of Vertiskos",
+    "climateText": "At an elevation of 140 metres, the village is surrounded by a green, semi-mountain landscape. The clean setting and the composition of the soil give the herbs a high concentration of essential oils and a strong aroma.",
+    "harvestTab": "The harvest",
+    "harvestTitle": "Picked by hand",
+    "harvestText": "On our fields we do not use chemicals or pesticides. The harvest is done carefully by hand at the right time, and drying takes place naturally in the shade."
   },
   "uses": {
     "eyebrow": "Kitchen and workshop",
