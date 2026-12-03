@@ -31,6 +31,7 @@ function Hero() {
       <div className="absolute inset-0 bg-olive-deep/70" />
       <div className="relative mx-auto grid min-h-[88vh] max-w-6xl content-end px-5 py-20">
         <p className="rise text-xs font-semibold tracking-[0.22em] text-gold uppercase">{t('hero.eyebrow')}</p>
+        <p className="rise mt-3 font-serif text-3xl text-gold sm:text-4xl">{t('hero.motto')}</p>
         <h1 className="rise mt-4 max-w-3xl font-serif text-5xl leading-[1.05] text-alabaster sm:text-6xl">
           {t('hero.title')}
         </h1>
