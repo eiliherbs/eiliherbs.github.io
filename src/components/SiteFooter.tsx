@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import { HomeLink } from '@/components/HomeLink'
 
 const legalLinks = [
@@ -33,7 +33,20 @@ export function SiteFooter() {
           ))}
         </nav>
         <p className="mt-8 border-t border-alabaster/20 pt-4 text-sm text-alabaster/80">
-          {t('footer.copyright', { year })}
+          <Trans
+            i18nKey="footer.copyright"
+            values={{ year }}
+            components={{
+              credit: (
+                <a
+                  className="underline decoration-alabaster/40 underline-offset-4 hover:decoration-alabaster"
+                  href="https://www.theofanismarkou.com"
+                  target="_blank"
+                  rel="noreferrer"
+                />
+              ),
+            }}
+          />
         </p>
       </div>
     </footer>

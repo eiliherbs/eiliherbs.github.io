@@ -240,7 +240,7 @@
     "privacy": "Πολιτική απορρήτου",
     "terms": "Όροι χρήσης",
     "cookies": "Cookies",
-    "copyright": "© {{year}} Eili Herbs. Δημιουργήθηκε από τον Theofanis Markou."
+    "copyright": "© {{year}} Eili Herbs. Δημιουργήθηκε από τον <credit>Theofanis Markou</credit>."
   },
   "legal": {
     "kicker": "Νομικά",

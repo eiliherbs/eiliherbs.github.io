@@ -240,7 +240,7 @@
     "privacy": "Datenschutz",
     "terms": "Nutzungsbedingungen",
     "cookies": "Cookies",
-    "copyright": "© {{year}} Eili Herbs. Erstellt von Theofanis Markou."
+    "copyright": "© {{year}} Eili Herbs. Erstellt von <credit>Theofanis Markou</credit>."
   },
   "legal": {
     "kicker": "Rechtliches",
